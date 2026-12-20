@@ -26,7 +26,7 @@ GCP / GitHub / Cloudflare にまたがる secret の所在を横断的に把握�
 
 | env | name | trigger | route |
 |---|---|---|---|
-| staging (live) | `secrets-inventory-staging` | PR (non-draft) | `workers.dev` + CF Access |
+| staging (live) | `secrets-inventory-staging` | PR (non-draft) | `security-inventory.ippoan.org` + CF Access |
 | production | `secrets-inventory` | `v*` tag push | (未割当) |
 
 PR を上げると `frontend-ci.yml` 経由で staging に auto-deploy される。staging
